@@ -1,4 +1,3 @@
-
 # hi abigaelle 😊😊😊😊😊😊😊😊😊
 
 i love you so much
@@ -13,6 +12,7 @@ something brought us together again for a second time
 
 <details>
 <summary>🎁 click me!!!!!</summary>
+<sub>♡ 12.31.2026</sub>
 
 # will you be my girlfriend!??!?!?!?!?!?
 
@@ -26,6 +26,8 @@ something brought us together again for a second time
 
 ## you are my person and i am so so so so so in love with you
 
-## i waited till 12/31 for this so we could have a nice day we get back together on, nice and memorable.
+## me and you BELONG together and i would never want anything to ruin that for us
+
+*(i waited till 12/31 for this so we could have a nice day we get back together on, nice and memorable.)*
 
 </details>
