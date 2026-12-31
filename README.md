@@ -11,8 +11,21 @@ something brought us together again for a second time
 
 ## so...............................
 
-will u be my girlfriend!??!?!?!?!?!? 
+<details>
+<summary>🎁 click me!!!!!</summary>
 
+# will you be my girlfriend!??!?!?!?!?!?
 
 (us below)
-![this is us btw](gif.gif)
+
+<img src="./gif.gif" width="300" alt="this is us btw">
+
+## i PROMISE i will try to be the best i can to you and we will live very happily 
+
+## me and you are very compatible and i don't want that to ever go to waste
+
+## you are my person and i am so so so so so in love with you
+
+## i waited till 12/31 for this so we could have a nice day we get back together on, nice and memorable.
+
+</details>
